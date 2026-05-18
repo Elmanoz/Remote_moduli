@@ -1,0 +1,7 @@
+streamlit
+pandas
+pytesseract
+pdf2image
+openpyxl
+Pillow
+python-multipart
